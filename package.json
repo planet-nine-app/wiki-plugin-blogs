@@ -1,0 +1,39 @@
+{
+  "name": "wiki-plugin-blogs",
+  "version": "0.0.1",
+  "description": "Distributed blog platform for federated wiki using Caniblog feed spec",
+  "keywords": [
+    "wiki",
+    "federated",
+    "blog",
+    "caniblog",
+    "publishing",
+    "planet-nine",
+    "the-advancement"
+  ],
+  "homepage": "https://github.com/planet-nine-app/wiki-plugin-blogs#readme",
+  "bugs": {
+    "url": "https://github.com/planet-nine-app/wiki-plugin-blogs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/planet-nine-app/wiki-plugin-blogs.git"
+  },
+  "license": "MIT",
+  "author": "planetnineisaspaceship",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "multer": "^1.4.5-lts.1",
+    "http-proxy": "^1.18.1",
+    "node-fetch": "^2.6.1",
+    "form-data": "^4.0.0",
+    "sessionless-node": "^0.9.12",
+    "marked": "^4.0.0",
+    "turndown": "^7.1.1",
+    "sanitize-html": "^2.10.0"
+  }
+}
